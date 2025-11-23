@@ -1,0 +1,13 @@
+:root{
+  --max-width: 900px;
+}
+body{
+  background: #f8fafc;
+}
+.container{max-width:var(--max-width)}
+
+.card { border-radius: 10px }
+
+.activity-card .card-body { padding: 0.9rem }
+
+.post-card .card-body { padding: 0.9rem }
