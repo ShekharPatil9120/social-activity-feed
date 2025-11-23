@@ -1,25 +1,43 @@
-# Social Activity Feed - Frontend
+# Social Activity Feed – Frontend (HTML / CSS / JavaScript)
 
-This is a Vite + React frontend for the Social Activity Feed backend.
+This is the frontend interface for the **Social Activity Feed** project.  
+It is built using **HTML, CSS, Bootstrap, and vanilla JavaScript**, and integrates with the Django REST Framework backend using JWT authentication.
 
-Quick start:
+The frontend is lightweight, fast, and fully decoupled from the backend.
 
-1. cd frontend
-2. npm install
-3. npm run dev
+---
 
-By default the frontend expects the backend at `http://127.0.0.1:8000`. To change, set `REACT_APP_API_BASE` in your environment.
+## 🚀 Features
 
-Features:
-- Login / Signup (JWT stored in localStorage)
-- Activity feed
-- Create post
-- Profile view with follow/block
-- Like posts
-- TailwindCSS styling
+### 🔐 Authentication
+- User Signup  
+- User Login  
+- JWT-based authentication  
+- Tokens stored securely in `localStorage`
 
-Files of interest:
-- `src/context/AuthContext.jsx` - authentication state and helpers
-- `src/api/axios.js` - Axios instance with Authorization header interceptor
-- `src/pages` - route pages
-- `src/components` - shared components
+### 📝 Posts
+- Create posts  
+- View feed posts  
+- Like posts  
+- View posts by any user  
+
+### 👤 Profiles
+- My Profile  
+- Edit full name, bio, profile picture  
+- Other User Profile  
+- Follow/Unfollow  
+- Block/Unblock  
+
+### 📢 Activity Feed
+Shows all activities:
+- Post creation  
+- Likes  
+- Follows  
+- Blocks  
+- Admin/Owner delete actions  
+
+### 🎨 Styling
+- Responsive UI using **Bootstrap 5**
+- Clean layout for easy navigation
+
+
